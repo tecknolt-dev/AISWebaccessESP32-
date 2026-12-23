@@ -67,4 +67,4 @@ the beacon-link maths, the JSON the sketch generates, and the web page rendering
 **On hardware:** running on an ESP32-32U DevKit with 0 bad checksums and a 100 % reference-beacon
 link to the Port Adelaide base station.
 
-73 de VK5KK
+73 de David VK5KK
