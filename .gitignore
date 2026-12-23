@@ -1,0 +1,5 @@
+*.o
+test/test_decode
+test/test_table
+.vscode/
+build/
